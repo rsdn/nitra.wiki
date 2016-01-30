@@ -10,3 +10,4 @@
 ![](https://raw.githubusercontent.com/rsdn/nitra/master/Doc/BuildProcess/NuGet-Packege-Sources-menu.png)
 ![](https://raw.githubusercontent.com/rsdn/nitra/master/Doc/BuildProcess/NuGet-Packege-Sources-dialog.png)
 6. Open and build Nitra.sln.
+7. Set as startuo the "Nitra.Visualizer" project to test some language dll.
