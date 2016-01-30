@@ -19,4 +19,4 @@ The plugin was generated from [language specification DSLs](https://github.com/J
 
 ## Development
 
-[Nitra Build process]
+[[Nitra Build process]]
