@@ -1,4 +1,4 @@
-== Overview ==
+## Overview
 
 Nitra is a [language workbench](http://martinfowler.com/bliki/LanguageWorkbench.html). You can use Nitra to create or extend a [general-purpose programming language](https://en.wikipedia.org/wiki/General-purpose_language) or a domain-specific language ([DSL](https://en.wikipedia.org/wiki/Domain-specific_language)).
 
@@ -17,6 +17,6 @@ Following screenshot shows Resharper plugin for C# language implemented in Nitra
 
 The plugin was generated from [language specification DSLs](https://github.com/JetBrains/Nitra/tree/master/Grammars/CSharp/CSharp.Grammar/CSharp).
 
-== Development ==
+## Development
 
 [Nitra Build process]
