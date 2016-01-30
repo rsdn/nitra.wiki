@@ -5,8 +5,6 @@
 3. Run [Clear.cmd](https://github.com/rsdn/nitra/blob/master/Clear.cmd).
 4. Open VS as Administrator (with Administrator rights).
 5. Edit "NuGet Packege Sources". 
-
-..* Add "NuGetSource" with "<Nitra root>\bin\Debug\NuGetSource" url.
-..* If you use VS2015 or higher unselect "nuget.org" sourse and create "nuget-old.org" with "https://www.nuget.org/api/v2/" url.
-
+  * Add "NuGetSource" with "<Nitra root>\bin\Debug\NuGetSource" url.
+  * If you use VS2015 or higher unselect "nuget.org" sourse and create "nuget-old.org" with "https://www.nuget.org/api/v2/" url.
 6. Open and build Nitra.sln.
