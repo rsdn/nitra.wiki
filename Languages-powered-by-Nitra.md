@@ -1,0 +1,7 @@
+* [Mini-C](https://github.com/rsdn/Nitra-Mini-C): parser, typer, MSIL generator
+* [C#](https://github.com/rsdn/nitra/tree/master/Grammars/CSharp): parser, typer (incomplate, only top level typing)
+* [JSON](https://github.com/rsdn/nitra/tree/master/Grammars/Json/Json.Grammar): parser
+* [URI (web URL)](https://github.com/rsdn/rsdn.format/blob/master/RsdnMarkdown/RsdnMarkdown/Uri.nitra): parser
+* [dialect of Markdown](https://github.com/rsdn/rsdn.format/tree/master/RsdnMarkdown/RsdnMarkdown) for http://rsdn.ru: parser, converter to HTML
+* [HLSL](https://github.com/tgjones/hlsl-parser-nitra): parser
+* [Expression based calculator](https://github.com/rsdn/nitra/tree/master/Grammars/Samples/Calculator/Sample.Calc): parser, intrpreter (example)
