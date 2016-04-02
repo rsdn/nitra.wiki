@@ -31,7 +31,6 @@
 * Client/Server IDE Engine - **in the work**
 * Visual Studio plug-in generation - **in the work**
 * Support Nitra driven languages (files) in VS solution/projects - **in the work**
-* VS plug-in generator utility
 
 #### Bootstrapping - *in the work*
 * Move typing of Nitra on Dependent Properties - **in the work**
