@@ -1,3 +1,5 @@
+_This milestone is completed_
+
 ### Parser
 
 The goal of this phase is to build a structured text recognition framework, a little bit like ANTLR, but with extensible grammars.
