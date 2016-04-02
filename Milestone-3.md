@@ -55,4 +55,6 @@ Example:
 #### Completing this phase means we can do the following:
 * Implement IDE support for Nitra
 * Implement Extensible C# and Nemerle 2.0 on Nitra
+* Make Nitra independent from Nemerle 1.0.
+* Move Nitra on .Net backend and Nemerle 2.0.
 * Release Nitra 1.0 (make distributive and deploying nuget packages)
