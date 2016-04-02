@@ -22,17 +22,21 @@
 #### IDE support API - _done_
 * Symbols highlighting
 * Error highlighting
-* Go to defenitions
+* Go to definitions
 * Find all references
 * Keyword completion
 * Symbol completion
 
 #### Projects and solutions - *in the work*
-* Client/Sertver IDE Engine - **in the work**
-* Visual Studio plagin generation - **in the work**
+* Client/Server IDE Engine - **in the work**
+* Visual Studio plug-in generation - **in the work**
 * Support Nitra driven languages (files) in VS solution/projects - **in the work**
+* VS plug-in generator utility
+
+#### Bootstrapping - *in the work*
+* Move typing of Nitra on Dependent Properties - **in the work**
+* Move code generation on new Nitra Symbols - **in the work**
 
 #### Completing this phase means we can do the following:
-* Implement (semi)automatic VS support for these ASTs
-* Implement project and solutions support
-* Implement basic IDE supprt
+* Implement semantic analisis (typing) engine.
+* Implement IDE support for Nitra powered languages.
