@@ -1,8 +1,8 @@
 ## Windows 
 
 1. [Build](https://github.com/rsdn/nemerle/wiki/Nemerle-build-process-(for-Nemerle-developers)) or [install](http://nemerle.org/Downloads) Nemerle.
-2. Run [BuildBoot.cmd](https://github.com/rsdn/nitra/blob/master/BuildBoot.cmd).
-3. Run [Clear.cmd](https://github.com/rsdn/nitra/blob/master/Clear.cmd).
+2. Run [Clear.cmd](https://github.com/rsdn/nitra/blob/master/Clear.cmd).
+3. Run [BuildBoot.cmd](https://github.com/rsdn/nitra/blob/master/BuildBoot.cmd).
 4. Open VS as Administrator (with Administrator rights).
 5. Edit "NuGet Packege Sources". 
   * Add "NuGetSource" with "<Nitra root>\bin\Debug\NuGetSource" url.
