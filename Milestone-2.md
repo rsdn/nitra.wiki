@@ -27,10 +27,10 @@
 * Keyword completion
 * Symbol completion
 
-#### Projects and solutions - *in the work*
-* Client/Server IDE Engine - **in the work**
-* Visual Studio plug-in generation - **in the work**
-* Support Nitra driven languages (files) in VS solution/projects - **in the work**
+#### Projects and solutions - _done_
+* Client/Server IDE Engine - _done_
+* Visual Studio plug-in generation - _done_
+* Support Nitra driven languages (files) in VS solution/projects - _done_
 
 #### Bootstrapping - *in the work*
 * Move typing of Nitra on Dependent Properties - **in the work**
