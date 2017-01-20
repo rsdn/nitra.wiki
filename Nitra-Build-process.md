@@ -1,8 +1,9 @@
 ## Windows 
 
 1. [Build](https://github.com/rsdn/nemerle/wiki/Nemerle-build-process-(for-Nemerle-developers)) or [install](http://nemerle.org/Downloads) Nemerle.
-2. Run [Clear.cmd](https://github.com/rsdn/nitra/blob/master/Clear.cmd).
-3. Run [BuildBoot.cmd](https://github.com/rsdn/nitra/blob/master/BuildBoot.cmd).
-4. Open VS as Administrator (with Administrator rights).
-5. Open and build Nitra.sln.
-6. "Set as StartUp" the "Nitra.Visualizer" project to test some language dll.
+2. Clone the Nitra repo from https://github.com/rsdn/nitra. We recommends use GitExtentions (http://sourceforge.net/projects/gitextensions) for work with GIT. **Use the shortest root path**. Make sure there are **no spaces in the path**. For example: `С:\Projects\Nitra`. Long root path can lead to fail of building process.
+3. Run [Clear.cmd](https://github.com/rsdn/nitra/blob/master/Clear.cmd) if you updated source.
+4. Run [BuildBoot.cmd](https://github.com/rsdn/nitra/blob/master/BuildBoot.cmd).
+5. Open VS as Administrator (with Administrator rights).
+6. Open and build Nitra.sln.
+7. "Set as StartUp" the "Nitra.Visualizer" project to test some language dll.
