@@ -3,15 +3,15 @@ HintML is a DSL intended for formatting the contents of hints (tooltips) and com
 HintML HintML is based on XML.
 
 Currently the following tags are supported:
-* Hint - surround a hint text or a embedded hint.
-* keyword — highlights the text with the color used for the keywords (the default is blue).
-* symbol - describes the symbol. The "span-class" attribute allows you to specify name of a span class (used to highlight symbols). The "id" attribute - allows you to set the symbol id (it is taken from the corresponding symbol property). If id is specified, the nested hint will be displayed for the symbol.
-* ref - link (analog of url in HTML) allows you to display a link with some action. Currently two attributes are available: "goto" and "goto line" actions. They can be used to navigate through a code. The "handler" attribute specifies the action, and the optional "hint" attribute is a tooltip.
-* b — bold.
-* i — italic.
-* u — underline.
-* font — font. Attributes: size, face, color.
-* code — monospaced font for a code.
+* **hint** - surround a hint text or a embedded hint.
+* **keyword** — highlights the text with the color used for the keywords (the default is blue).
+* **symbol** - describes the symbol. The `span-class` attribute allows you to specify name of a span class (used to highlight symbols). The `id` attribute - allows you to set the symbol id (it is taken from the corresponding symbol property). If id is specified, the nested hint will be displayed for the symbol.
+* **ref** - link (analog of url in HTML) allows you to display a link with some action. Currently two attributes are available: `goto` and `goto line` actions. They can be used to navigate through a code. The `handler` attribute specifies the action, and the optional `hint` attribute is a tooltip.
+* **b** — bold.
+* **i** — italic.
+* **u** — underline.
+* **font** — font. Attributes: `size`, `face`, `color`.
+* **code** — monospaced font for a code.
 
 To introduce the hint for your symbol you should override the MakeHint method:
 ```nitra
