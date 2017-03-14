@@ -6,7 +6,7 @@ You should have installed:
 
 Steps:
 
-1. [Build](https://github.com/rsdn/nemerle/wiki/Nemerle-build-process-(for-Nemerle-developers)) or [install](http://nemerle.org/Downloads) Nemerle.
+1. [Build](https://github.com/rsdn/nemerle/wiki/Nemerle-build-process-(for-Nemerle-developers)) or [install](http://nemerle.org/Downloads) Nemerle. Note: You **must have the latest version** of Nemerle!
 2. Clone the Nitra repo from https://github.com/rsdn/nitra. We recommends use GitExtentions (http://sourceforge.net/projects/gitextensions) for work with GIT. **Use the shortest root path**. Make sure there are **no spaces in the path**. For example: `С:\Projects\Nitra`. Long root path can lead to fail of building process.
 3. Run [Clear.cmd](https://github.com/rsdn/nitra/blob/master/Clear.cmd) if you updated source.
 4. Run [BuildBoot.cmd](https://github.com/rsdn/nitra/blob/master/BuildBoot.cmd).
