@@ -1,7 +1,7 @@
 ## Windows 
 
 You should have installed:
-* Visual Studio 2015 with **Update 3** or higher (any edition).
+* Visual Studio 2017 or higher (any edition).
 * Visual Studio SDK ([you need enable Visual Studio Extensibility Tools option in VS installer](https://msdn.microsoft.com/en-us/library/mt683786.aspx?f=255&MSPPError=-2147217396))
 
 Steps:
