@@ -11,5 +11,5 @@ Steps:
 3. Run [Clear.cmd](https://github.com/rsdn/nitra/blob/master/Clear.cmd) if you updated source.
 4. Run [BuildBoot.cmd](https://github.com/rsdn/nitra/blob/master/BuildBoot.cmd).
 5. Open VS as Administrator (with Administrator rights).
-6. Open and build Nitra.sln.
+6. Open and build NitraTools.sln (if you not need IDE plugins to build), Nitra-Stagt1.sln (for full build) or Nitra.sln (for two stage build).
 7. "Set as StartUp" the "Nitra.Visualizer" project to test some language dll.
