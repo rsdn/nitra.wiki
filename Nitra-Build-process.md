@@ -13,4 +13,3 @@ Steps:
 1. Open VS as Administrator (with Administrator rights).
 1. Open and build NitraTools.sln (if you not need IDE plugins to build), Nitra-Stagt1.sln (for full build) or Nitra.sln (for two stage build).
 1. "Set as StartUp" the "Nitra.Visualizer" project to test some language dll.
-1. "c:\Program Files (x86)\Nemerle\Net-4.0\Nemerle.VisualStudio.vsix"
